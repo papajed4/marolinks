@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Solutions – Academic & HR Platforms | Marolinks</title>
+    <meta name="description" content="Explore Marolinks’ purpose-built solutions: GPAexpert, mPORTAL, ARDAW, College Bursar, and Personnel Manager. Simplify academic and HR operations.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicons/favicon.png">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'heading': ['"Source Serif 4"', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-red': '#8B1E1E',
+                        'charcoal': '#171717',
+                        'surface': '#F7F7F5',
+                    },
+                    borderRadius: {
+                        'card': '24px',
+                        'btn': '999px',
+                    },
+                    boxShadow: {
+                        'soft': 'rgba(24,39,75,0.12) 0px 8px 28px -6px, rgba(24,39,75,0.14) 0px 18px 88px -4px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body text-charcoal bg-white">
+
+    <!-- ================= STICKY NAVBAR ================= -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html">
+                    <img src="assets/images/marolinks_logo-removebg-preview.png" alt="Marolinks Logo" class="h-12 w-auto">
+                </a>
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="font-medium text-gray-700 hover:text-brand-red transition">Home</a>
+                    <a href="solutions.html" class="font-medium text-brand-red transition">Solutions</a>
+                    <a href="services.html" class="font-medium text-gray-700 hover:text-brand-red transition">Services</a>
+                    <a href="portfolio.html" class="font-medium text-gray-700 hover:text-brand-red transition">Portfolio</a>
+                    <a href="about.html" class="font-medium text-gray-700 hover:text-brand-red transition">About</a>
+                    <a href="contact.html" class="font-medium text-gray-700 hover:text-brand-red transition">Contact</a>
+                    <a href="contact.html" class="bg-brand-red text-white px-6 py-3 rounded-btn font-semibold hover:bg-red-900 transition shadow-md">Get a Quote</a>
+                </div>
+                <button id="menu-btn" class="lg:hidden text-3xl text-gray-700" aria-label="Menu">
+                    <iconify-icon icon="solar:menu-dots-bold" width="28"></iconify-icon>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t">
+            <div class="flex flex-col p-6 gap-4">
+                <a href="index.html">Home</a>
+                <a href="solutions.html">Solutions</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="bg-brand-red text-white text-center py-3 rounded-btn">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section class="relative pt-40 pb-20 lg:pt-48 lg:pb-28 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+                <div class="fade-up">
+                    <span class="inline-block text-brand-red font-semibold tracking-widest text-sm uppercase mb-4 border-l-4 border-brand-red pl-4">Purpose‑Built Solutions</span>
+                    <h1 class="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold leading-tight text-charcoal max-w-4xl mx-auto">
+                        Technology That Powers Modern Institutions
+                    </h1>
+                    <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+                        From academic management to human resource optimization, our solutions are designed to simplify operations, improve efficiency, and support long‑term growth.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ACADEMIC SOLUTIONS GRID ================= -->
+        <section class="py-20 lg:py-28 bg-surface">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 fade-up">
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold">Academic Solutions</h2>
+                    <div class="w-20 h-0.5 bg-brand-red mx-auto mt-4"></div>
+                    <p class="text-gray-600 mt-5 max-w-2xl mx-auto">Streamline academic operations, improve student outcomes, and maintain data integrity.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- GPAexpert™ -->
+                    <div class="bg-white rounded-card overflow-hidden shadow-sm hover-lift group fade-up">
+                        <div class="h-48 overflow-hidden"><img src="assets/images/gpa.jpg" alt="GPAexpert" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                        <div class="p-6">
+                            <span class="inline-block px-3 py-1 bg-red-50 text-brand-red text-xs rounded-full font-semibold">Academic Management</span>
+                            <h3 class="font-heading text-2xl font-bold mt-4">GPAexpert™</h3>
+                            <p class="text-gray-600 mt-2 text-sm">Streamline result processing, reporting, and academic performance management.</p>
+                            <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Examination Processing</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Academic Reports</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Student Records</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- mPORTAL™ -->
+                    <div class="bg-white rounded-card overflow-hidden shadow-sm hover-lift group fade-up">
+                        <div class="h-48 overflow-hidden"><img src="assets/images/eportal.png" alt="mPORTAL" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                        <div class="p-6">
+                            <span class="inline-block px-3 py-1 bg-red-50 text-brand-red text-xs rounded-full font-semibold">Student Portal</span>
+                            <h3 class="font-heading text-2xl font-bold mt-4">mPORTAL™</h3>
+                            <p class="text-gray-600 mt-2 text-sm">Empower students with seamless access to academic services and information.</p>
+                            <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Course Registration</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Result Access</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Student Dashboard</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- ARDAW™ -->
+                    <div class="bg-white rounded-card overflow-hidden shadow-sm hover-lift group fade-up">
+                        <div class="h-48 overflow-hidden"><img src="assets/images/ardaw.jpg" alt="ARDAW" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                        <div class="p-6">
+                            <span class="inline-block px-3 py-1 bg-red-50 text-brand-red text-xs rounded-full font-semibold">Data Warehouse</span>
+                            <h3 class="font-heading text-2xl font-bold mt-4">ARDAW™</h3>
+                            <p class="text-gray-600 mt-2 text-sm">Preserve and manage graduate records with confidence and accuracy.</p>
+                            <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Transcript Support</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Certificate Records</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Secure Archiving</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- College Bursar™ -->
+                    <div class="bg-white rounded-card overflow-hidden shadow-sm hover-lift group fade-up">
+                        <div class="h-48 overflow-hidden"><img src="assets/images/college.jpg" alt="College Bursar" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></div>
+                        <div class="p-6">
+                            <span class="inline-block px-3 py-1 bg-red-50 text-brand-red text-xs rounded-full font-semibold">Financial Management</span>
+                            <h3 class="font-heading text-2xl font-bold mt-4">College Bursar™</h3>
+                            <p class="text-gray-600 mt-2 text-sm">Simplify financial processes and improve institutional accountability.</p>
+                            <ul class="mt-4 space-y-2 text-sm text-gray-600">
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Fee Administration</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Financial Reporting</li>
+                                <li class="flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Revenue Tracking</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= HR SOLUTION FEATURE ================= -->
+        <section class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 fade-up">
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold">Human Resource Solution</h2>
+                    <div class="w-20 h-0.5 bg-brand-red mx-auto mt-4"></div>
+                    <p class="text-gray-600 mt-5 max-w-2xl mx-auto">Optimize your workforce management with a powerful, integrated HR platform.</p>
+                </div>
+
+                <div class="bg-surface rounded-card border border-gray-200 overflow-hidden hover-lift fade-up">
+                    <div class="grid lg:grid-cols-2 items-center">
+                        <img src="assets/images/personelmgr.png" alt="Personnel Manager" class="w-full h-full object-cover min-h-[380px]">
+                        <div class="p-8 lg:p-12">
+                            <span class="inline-block bg-red-50 text-brand-red px-4 py-2 rounded-full text-sm font-semibold">HR Management</span>
+                            <h3 class="font-heading text-3xl lg:text-4xl font-bold mt-6">Personnel Manager (PM2.0)</h3>
+                            <p class="text-gray-600 mt-5">A powerful staff portal built to improve workforce administration, streamline HR processes, and enhance organizational productivity.</p>
+                            <div class="grid grid-cols-2 gap-3 mt-6">
+                                <div class="bg-white p-3 rounded-xl text-sm font-medium flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Staff Records</div>
+                                <div class="bg-white p-3 rounded-xl text-sm font-medium flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Leave Management</div>
+                                <div class="bg-white p-3 rounded-xl text-sm font-medium flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> Performance Tracking</div>
+                                <div class="bg-white p-3 rounded-xl text-sm font-medium flex items-center gap-2"><iconify-icon icon="solar:check-circle-bold" width="18" class="text-brand-red"></iconify-icon> HR Reporting</div>
+                            </div>
+                            <a href="contact.html" class="inline-block mt-8 bg-brand-red text-white px-8 py-3 rounded-btn font-semibold hover:bg-red-900 transition shadow-md hover:shadow-lg">Request a Demo →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= BENEFITS SECTION ================= -->
+        <section class="py-20 lg:py-28 bg-surface">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+                <span class="text-brand-red font-semibold tracking-widest uppercase text-sm">Why Choose Our Solutions</span>
+                <h2 class="font-heading text-4xl md:text-5xl font-bold mt-4">Benefits That Matter</h2>
+                <div class="grid md:grid-cols-3 gap-8 mt-16">
+                    <div class="bg-white p-8 rounded-card text-center hover-lift fade-up">
+                        <div class="w-16 h-16 rounded-2xl bg-red-50 flex items-center justify-center mx-auto"><iconify-icon icon="solar:chart-2-bold" width="32" class="text-brand-red"></iconify-icon></div>
+                        <h3 class="font-heading text-xl font-bold mt-5">Increased Efficiency</h3>
+                        <p class="text-gray-500 mt-2">Automate routine tasks and reduce manual workload.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-card text-center hover-lift fade-up">
+                        <div class="w-16 h-16 rounded-2xl bg-red-50 flex items-center justify-center mx-auto"><iconify-icon icon="solar:shield-check-bold" width="32" class="text-brand-red"></iconify-icon></div>
+                        <h3 class="font-heading text-xl font-bold mt-5">Data Security</h3>
+                        <p class="text-gray-500 mt-2">Enterprise‑grade encryption and access controls.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-card text-center hover-lift fade-up">
+                        <div class="w-16 h-16 rounded-2xl bg-red-50 flex items-center justify-center mx-auto"><iconify-icon icon="solar:monitor-smartphone-bold" width="32" class="text-brand-red"></iconify-icon></div>
+                        <h3 class="font-heading text-xl font-bold mt-5">24/7 Accessibility</h3>
+                        <p class="text-gray-500 mt-2">Access from anywhere, on any device.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FAQ SECTION ================= -->
+        <section class="py-20 lg:py-28 bg-white">
+            <div class="max-w-4xl mx-auto px-6 lg:px-8">
+                <div class="text-center fade-up">
+                    <span class="text-brand-red font-semibold tracking-widest uppercase text-sm">Common Questions</span>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold mt-4">Frequently Asked Questions</h2>
+                </div>
+                <div class="mt-12 space-y-4">
+                    <div class="border border-gray-200 rounded-card p-6 hover:shadow-soft transition">
+                        <h3 class="font-heading text-xl font-bold">Can the solutions be customized for my institution?</h3>
+                        <p class="text-gray-600 mt-2">Yes. All our solutions are fully customizable to match your specific workflows, policies, and branding requirements.</p>
+                    </div>
+                    <div class="border border-gray-200 rounded-card p-6 hover:shadow-soft transition">
+                        <h3 class="font-heading text-xl font-bold">Do you provide training and support?</h3>
+                        <p class="text-gray-600 mt-2">Absolutely. We offer comprehensive training for administrators and end‑users, plus 24/7 technical support.</p>
+                    </div>
+                    <div class="border border-gray-200 rounded-card p-6 hover:shadow-soft transition">
+                        <h3 class="font-heading text-xl font-bold">How long does implementation take?</h3>
+                        <p class="text-gray-600 mt-2">Typically 4–8 weeks depending on the scope. We follow a structured rollout plan to minimize disruption.</p>
+                    </div>
+                    <div class="border border-gray-200 rounded-card p-6 hover:shadow-soft transition">
+                        <h3 class="font-heading text-xl font-bold">Are the solutions cloud‑based or on‑premise?</h3>
+                        <p class="text-gray-600 mt-2">We offer both options – cloud (SaaS) for lower upfront costs or on‑premise for institutions with strict data residency requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CTA BANNER ================= -->
+        <section class="py-20 bg-brand-red text-white">
+            <div class="max-w-4xl mx-auto text-center px-6">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold">Ready to Transform Your Operations?</h2>
+                <p class="mt-5 text-red-100 text-lg">Schedule a personalized demo and see how our solutions can work for you.</p>
+                <div class="flex flex-wrap justify-center gap-5 mt-10">
+                    <a href="contact.html" class="bg-white text-brand-red px-8 py-4 rounded-btn font-semibold hover:shadow-xl transition hover:-translate-y-1">Request a Demo</a>
+                    <a href="contact.html" class="border-2 border-white px-8 py-4 rounded-btn font-semibold hover:bg-white hover:text-brand-red transition">Contact Sales</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-charcoal text-gray-400 pt-20 pb-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <img src="assets/images/marolinks_logo-removebg-preview.png" alt="Marolinks" class="h-12 bg-white p-1 rounded-lg">
+                    <p class="mt-5 text-gray-500">Delivering enterprise software, academic solutions, and digital transformation that creates lasting impact.</p>
+                </div>
+                <div>
+                    <h4 class="text-white text-xl font-heading font-semibold">Quick Links</h4>
+                    <ul class="mt-5 space-y-2">
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="solutions.html" class="hover:text-white transition">Solutions</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Portfolio</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white text-xl font-heading font-semibold">Solutions</h4>
+                    <ul class="mt-5 space-y-2 text-gray-400">
+                        <li>GPAexpert™</li>
+                        <li>mPORTAL™</li>
+                        <li>ARDAW™</li>
+                        <li>College Bursar™</li>
+                        <li>Personnel Manager (PM2.0)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white text-xl font-heading font-semibold">Connect</h4>
+                    <div class="mt-5 space-y-3">
+                        <p>enquiries@marolinks.com</p>
+                        <p>+234 708 712 9298</p>
+                        <div class="flex gap-4 pt-2">
+                            <a href="#" class="hover:text-white transition"><iconify-icon icon="mdi:facebook" width="24"></iconify-icon></a>
+                            <a href="#" class="hover:text-white transition"><iconify-icon icon="mdi:twitter" width="24"></iconify-icon></a>
+                            <a href="#" class="hover:text-white transition"><iconify-icon icon="mdi:linkedin" width="24"></iconify-icon></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500">© 2026 Marolinks Communications Limited. All rights reserved.</p>
+                <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="bg-brand-red hover:bg-red-800 w-10 h-10 rounded-full text-white transition">↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        }
+    </script>
+</body>
+</html>

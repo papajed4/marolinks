@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Marolinks – Get in Touch | Lagos & Auchi Offices</title>
+    <meta name="description" content="Contact Marolinks Communications Limited. Offices in Lagos and Auchi. Call us, email, or send a message for enterprise software, academic solutions, and IT consultancy.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicons/favicon.png">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'heading': ['"Source Serif 4"', 'serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-red': '#8B1E1E',
+                        'charcoal': '#171717',
+                        'surface': '#F7F7F5',
+                    },
+                    borderRadius: {
+                        'card': '24px',
+                        'btn': '999px',
+                    },
+                    boxShadow: {
+                        'soft': 'rgba(24,39,75,0.12) 0px 8px 28px -6px, rgba(24,39,75,0.14) 0px 18px 88px -4px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-body text-charcoal bg-white">
+
+    <!-- ================= STICKY NAVBAR ================= -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html">
+                    <img src="assets/images/marolinks_logo-removebg-preview.png" alt="Marolinks Logo" class="h-12 w-auto">
+                </a>
+                <div class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="font-medium text-gray-700 hover:text-brand-red transition">Home</a>
+                    <a href="solutions.html" class="font-medium text-gray-700 hover:text-brand-red transition">Solutions</a>
+                    <a href="services.html" class="font-medium text-gray-700 hover:text-brand-red transition">Services</a>
+                    <a href="portfolio.html" class="font-medium text-gray-700 hover:text-brand-red transition">Portfolio</a>
+                    <a href="about.html" class="font-medium text-gray-700 hover:text-brand-red transition">About</a>
+                    <a href="contact.html" class="font-medium text-brand-red transition">Contact</a>
+                    <a href="contact.html" class="bg-brand-red text-white px-6 py-3 rounded-btn font-semibold hover:bg-red-900 transition shadow-md">Get a Quote</a>
+                </div>
+                <button id="menu-btn" class="lg:hidden text-3xl text-gray-700" aria-label="Menu">
+                    <iconify-icon icon="solar:menu-dots-bold" width="28"></iconify-icon>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t">
+            <div class="flex flex-col p-6 gap-4">
+                <a href="index.html">Home</a>
+                <a href="solutions.html">Solutions</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="bg-brand-red text-white text-center py-3 rounded-btn">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ================= HERO SECTION ================= -->
+        <section class="relative pt-40 pb-20 lg:pt-48 lg:pb-28 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+                <div class="fade-up">
+                    <span class="inline-block text-brand-red font-semibold tracking-widest text-sm uppercase mb-4 border-l-4 border-brand-red pl-4">Get in Touch</span>
+                    <h1 class="font-heading text-5xl md:text-6xl lg:text-7xl font-semibold leading-tight text-charcoal max-w-4xl mx-auto">
+                        Let's Start a Conversation
+                    </h1>
+                    <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+                        Whether you need enterprise software, academic solutions, IT consultancy, or digital transformation support – we're here to help.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT FORM + OFFICE INFO ================= -->
+        <section class="py-20 lg:py-28 bg-surface">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div class="bg-white rounded-card p-8 lg:p-10 shadow-sm fade-up">
+                        <h2 class="font-heading text-3xl font-bold">Send Us a Message</h2>
+                        <p class="text-gray-600 mt-2">Tell us about your project and we'll get back to you within 24 hours.</p>
+                        <form id="contact-form" class="mt-8 space-y-6" action="#" method="POST">
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Full Name <span class="text-brand-red">*</span></label>
+                                <input type="text" name="name" required placeholder="John Doe" class="w-full rounded-2xl border border-gray-300 px-5 py-4 focus:outline-none focus:ring-2 focus:ring-brand-red transition">
+                            </div>
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Email Address <span class="text-brand-red">*</span></label>
+                                <input type="email" name="email" required placeholder="you@example.com" class="w-full rounded-2xl border border-gray-300 px-5 py-4 focus:outline-none focus:ring-2 focus:ring-brand-red transition">
+                            </div>
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Organization</label>
+                                <input type="text" name="organization" placeholder="Your Organization" class="w-full rounded-2xl border border-gray-300 px-5 py-4 focus:outline-none focus:ring-2 focus:ring-brand-red transition">
+                            </div>
+                            <div>
+                                <label class="block mb-2 font-medium text-gray-700">Project Details <span class="text-brand-red">*</span></label>
+                                <textarea name="message" required rows="5" placeholder="Tell us about your project, requirements, or questions..." class="w-full rounded-2xl border border-gray-300 px-5 py-4 focus:outline-none focus:ring-2 focus:ring-brand-red transition resize-none"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-brand-red text-white py-4 rounded-2xl font-semibold hover:bg-red-900 transition duration-300 shadow-md hover:shadow-lg hover:-translate-y-1">Send Message →</button>
+                            <p class="text-xs text-gray-500 text-center mt-4">We typically respond within 24 business hours.</p>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div class="space-y-6">
+                        <!-- Lagos Office -->
+                        <div class="bg-white rounded-card p-8 hover-lift fade-up">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-2xl bg-red-50 flex items-center justify-center flex-shrink-0">
+                                    <iconify-icon icon="solar:map-point-bold" width="30" class="text-brand-red"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading text-2xl font-bold">Lagos Office</h3>
+                                    <p class="text-gray-600 mt-3 leading-relaxed">
+                                        32 Adegbola Street,<br>
+                                        Ikeja,<br>
+                                        Lagos State,<br>
+                                        Nigeria.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Auchi Office -->
+                        <div class="bg-white rounded-card p-8 hover-lift fade-up">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-2xl bg-red-50 flex items-center justify-center flex-shrink-0">
+                                    <iconify-icon icon="solar:buildings-bold" width="30" class="text-brand-red"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading text-2xl font-bold">Auchi Office</h3>
+                                    <p class="text-gray-600 mt-3 leading-relaxed">
+                                        Peace Lodge, G.R.A,<br>
+                                        Box 146,<br>
+                                        Auchi, Edo State,<br>
+                                        Nigeria.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Details -->
+                        <div class="bg-white rounded-card p-8 hover-lift fade-up">
+                            <div class="space-y-5">
+                                <div class="flex items-center gap-4">
+                                    <iconify-icon icon="solar:phone-bold" width="26" class="text-brand-red"></iconify-icon>
+                                    <div>
+                                        <p class="font-semibold">+234 708 712 9298</p>
+                                        <p class="font-semibold">+234 803 367 4581</p>
+                                        <p class="font-semibold">+234 703 670 4905</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <iconify-icon icon="solar:letter-bold" width="26" class="text-brand-red"></iconify-icon>
+                                    <p class="font-semibold">enquiries@marolinks.com</p>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <iconify-icon icon="solar:clock-circle-bold" width="26" class="text-brand-red"></iconify-icon>
+                                    <p class="text-gray-600">Monday – Friday: 9:00 AM – 6:00 PM (WAT)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MAP PLACEHOLDER ================= -->
+        <section class="py-20 lg:py-28 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-12 fade-up">
+                    <span class="text-brand-red font-semibold tracking-widest uppercase text-sm">Find Us</span>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold mt-4">Our Locations</h2>
+                    <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Visit our offices in Lagos or Auchi – we'd love to meet you.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Lagos Map Placeholder -->
+                    <div class="bg-surface rounded-card overflow-hidden shadow-sm fade-up">
+                        <div class="h-64 bg-gray-200 flex items-center justify-center relative">
+                            <iconify-icon icon="solar:map-point-bold" width="48" class="text-brand-red/60"></iconify-icon>
+                            <div class="absolute inset-0 flex items-center justify-center bg-black/5">
+                                <span class="bg-white/90 px-4 py-2 rounded-full text-sm font-medium shadow-sm">Lagos Office Location</span>
+                            </div>
+                        </div>
+                        <div class="p-6 text-center">
+                            <p class="text-gray-600">32 Adegbola Street, Ikeja, Lagos State</p>
+                            <a href="https://maps.google.com" target="_blank" class="inline-block mt-3 text-brand-red font-semibold hover:underline">View on Google Maps →</a>
+                        </div>
+                    </div>
+                    <!-- Auchi Map Placeholder -->
+                    <div class="bg-surface rounded-card overflow-hidden shadow-sm fade-up">
+                        <div class="h-64 bg-gray-200 flex items-center justify-center relative">
+                            <iconify-icon icon="solar:buildings-bold" width="48" class="text-brand-red/60"></iconify-icon>
+                            <div class="absolute inset-0 flex items-center justify-center bg-black/5">
+                                <span class="bg-white/90 px-4 py-2 rounded-full text-sm font-medium shadow-sm">Auchi Office Location</span>
+                            </div>
+                        </div>
+                        <div class="p-6 text-center">
+                            <p class="text-gray-600">Peace Lodge, G.R.A, Box 146, Auchi, Edo State</p>
+                            <a href="https://maps.google.com" target="_blank" class="inline-block mt-3 text-brand-red font-semibold hover:underline">View on Google Maps →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FAQ SECTION ================= -->
+        <section class="py-20 lg:py-28 bg-surface">
+            <div class="max-w-4xl mx-auto px-6 lg:px-8">
+                <div class="text-center fade-up">
+                    <span class="text-brand-red font-semibold tracking-widest uppercase text-sm">Common Questions</span>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold mt-4">Frequently Asked Questions</h2>
+                </div>
+                <div class="mt-12 space-y-4">
+                    <div class="bg-white rounded-card p-6 hover:shadow-soft transition fade-up">
+                        <h3 class="font-heading text-xl font-bold">How quickly can I expect a response?</h3>
+                        <p class="text-gray-600 mt-2">We typically respond within 24 business hours. For urgent inquiries, please call our Lagos office directly.</p>
+                    </div>
+                    <div class="bg-white rounded-card p-6 hover:shadow-soft transition fade-up">
+                        <h3 class="font-heading text-xl font-bold">Do you offer remote consultations?</h3>
+                        <p class="text-gray-600 mt-2">Yes. We can schedule video calls, phone calls, or send detailed proposals based on your needs.</p>
+                    </div>
+                    <div class="bg-white rounded-card p-6 hover:shadow-soft transition fade-up">
+                        <h3 class="font-heading text-xl font-bold">What information should I prepare before contacting you?</h3>
+                        <p class="text-gray-600 mt-2">Brief description of your organization, the problem you're solving, timeline, and any technical preferences.</p>
+                    </div>
+                    <div class="bg-white rounded-card p-6 hover:shadow-soft transition fade-up">
+                        <h3 class="font-heading text-xl font-bold">Do you provide support after project delivery?</h3>
+                        <p class="text-gray-600 mt-2">Absolutely. All our solutions include a warranty period and optional ongoing maintenance plans.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= CTA BANNER ================= -->
+        <section class="py-20 bg-brand-red text-white">
+            <div class="max-w-4xl mx-auto text-center px-6">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold">Ready to Get Started?</h2>
+                <p class="mt-5 text-red-100 text-lg">Fill out the form or give us a call – let's turn your ideas into reality.</p>
+                <div class="flex flex-wrap justify-center gap-5 mt-10">
+                    <a href="#contact-form" class="bg-white text-brand-red px-8 py-4 rounded-btn font-semibold hover:shadow-xl transition hover:-translate-y-1">Jump to Form</a>
+                    <a href="tel:+2347087129298" class="border-2 border-white px-8 py-4 rounded-btn font-semibold hover:bg-white hover:text-brand-red transition">Call Us Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-charcoal text-gray-400 pt-20 pb-8">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div>
+                    <img src="assets/images/marolinks_logo-removebg-preview.png" alt="Marolinks" class="h-12 bg-white p-1 rounded-lg">
+                    <p class="mt-5 text-gray-500">Delivering enterprise software, academic solutions, and digital transformation that creates lasting impact.</p>
+                </div>
+                <div>
+                    <h4 class="text-white text-xl font-heading font-semibold">Quick Links</h4>
+                    <ul class="mt-5 space-y-2">
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="solutions.html" class="hover:text-white transition">Solutions</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition">Portfolio</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white text-xl font-heading font-semibold">Solutions</h4>
+                    <ul class="mt-5 space-y-2 text-gray-400">
+                        <li>GPAexpert™</li>
+                        <li>mPORTAL™</li>
+                        <li>ARDAW™</li>
+                        <li>College Bursar™</li>
+                        <li>Personnel Manager (PM2.0)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white text-xl font-heading font-semibold">Connect</h4>
+                    <div class="mt-5 space-y-3">
+                        <p>enquiries@marolinks.com</p>
+                        <p>+234 708 712 9298</p>
+                        <div class="flex gap-4 pt-2">
+                            <a href="#" class="hover:text-white transition"><iconify-icon icon="mdi:facebook" width="24"></iconify-icon></a>
+                            <a href="#" class="hover:text-white transition"><iconify-icon icon="mdi:twitter" width="24"></iconify-icon></a>
+                            <a href="#" class="hover:text-white transition"><iconify-icon icon="mdi:linkedin" width="24"></iconify-icon></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500">© 2026 Marolinks Communications Limited. All rights reserved.</p>
+                <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="bg-brand-red hover:bg-red-800 w-10 h-10 rounded-full text-white transition">↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        }
+
+        // Simple form handling (prevent default, show success message)
+        const form = document.getElementById('contact-form');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // You can replace this with actual AJAX submission later
+                alert('Thank you for your message. A Marolinks representative will contact you within 24 hours.');
+                form.reset();
+            });
+        }
+    </script>
+</body>
+</html>
